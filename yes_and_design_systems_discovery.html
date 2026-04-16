@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yes & Design Systems - 设计系统总览</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0D0D0B 0%, #1A1A17 100%);
+      color: #F2F0EB;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    h1 {
+      font-size: 48px;
+      font-weight: 700;
+      background: linear-gradient(90deg, #FF5FA0, #D4CCFF);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      font-size: 16px;
+      color: #8A8880;
+      font-weight: 400;
+    }
+
+    .table-wrapper {
+      background: #1A1A17;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    thead {
+      background: #222220;
+    }
+
+    th {
+      padding: 18px 24px;
+      text-align: left;
+      font-size: 12px;
+      font-weight: 600;
+      color: #8A8880;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      border-bottom: 1px solid #2a2a28;
+    }
+
+    tbody tr {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+      transition: background 0.2s ease;
+    }
+
+    tbody tr:hover {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    tbody tr:last-child {
+      border-bottom: none;
+    }
+
+    td {
+      padding: 20px 24px;
+    }
+
+    .index {
+      font-family: 'Geist Mono', monospace;
+      font-size: 14px;
+      color: #8A8880;
+      width: 60px;
+    }
+
+    .name {
+      font-size: 15px;
+      font-weight: 500;
+      color: #F2F0EB;
+    }
+
+    .description {
+      font-size: 13px;
+      color: #8A8880;
+      margin-top: 4px;
+    }
+
+    .action {
+      text-align: right;
+      width: 140px;
+    }
+
+    .view-btn {
+      display: inline-block;
+      padding: 10px 24px;
+      background: linear-gradient(90deg, #FF5FA0, #D4CCFF);
+      color: #1A1040;
+      text-decoration: none;
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .view-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 16px rgba(255, 95, 160, 0.3);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      background: rgba(255, 95, 160, 0.1);
+      border: 1px solid rgba(255, 95, 160, 0.3);
+      border-radius: 12px;
+      font-size: 11px;
+      font-weight: 600;
+      color: #FF5FA0;
+      margin-left: 8px;
+    }
+
+    .badge.final {
+      background: rgba(212, 204, 255, 0.1);
+      border-color: rgba(212, 204, 255, 0.3);
+      color: #D4CCFF;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      padding-top: 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    footer p {
+      font-size: 13px;
+      color: #8A8880;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 32px;
+      }
+
+      th, td {
+        padding: 14px 16px;
+      }
+
+      .description {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Yes & Design Systems</h1>
+      <p class="subtitle">设计系统变体总览 · 10 个配色方案</p>
+    </header>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>设计系统名称</th>
+            <th>操作</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="index">01</td>
+            <td>
+              <div class="name">Ditto × Y2K Remix <span class="badge">remix</span></div>
+              <div class="description">Ditto 与 Y2K 风格的混合版本</div>
+            </td>
+            <td class="action">
+              <a href="yes_and_ditto_x_y2k_remix_ds.html" class="view-btn">查看</a>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="index">02</td>
+            <td>
+              <div class="name">Ditto Inspired</div>
+              <div class="description">受 Ditto 设计启发的配色方案</div>
+            </td>
+            <td class="action">
+              <a href="yes_and_ditto_inspired_ds.html" class="view-btn">查看</a>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="index">03</td>
+            <td>
+              <div class="name">Neon Pastel</div>
+              <div class="description">霓虹与柔和粉彩的结合</div>
+            </td>
+            <td class="action">
+              <a href="yes_and_neon_pastel_ds.html" class="view-btn">查看</a>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="index">04</td>
+            <td>
+              <div class="name">Y2K 8 Options</div>
+              <div class="description">Y2K 风格的 8 种配色选项</div>
+            </td>
+            <td class="action">
+              <a href="yes_and_y2k_8options.html" class="view-btn">查看</a>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="index">05</td>
+            <td>
+              <div class="name">Purple Green Complete</div>
+              <div class="description">紫绿双色完整设计系统</div>
+            </td>
+            <td class="action">
+              <a href="yes_and_purple_green_complete_ds.html" class="view-btn">查看</a>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="index">06</td>
+            <td>
+              <div class="name">Full Palette from Gradients</div>
+              <div class="description">从渐变中提取的完整调色板</div>
+            </td>
+            <td class="action">
+              <a href="yes_and_full_palette_from_gradients.html" class="view-btn">查看</a>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="index">07</td>
+            <td>
+              <div class="name">Purple Theme Standalone</div>
+              <div class="description">独立紫色主题方案</div>
+            </td>
+            <td class="action">
+              <a href="yes_and_purple_theme_standalone.html" class="view-btn">查看</a>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="index">08</td>
+            <td>
+              <div class="name">WeTransfer Green</div>
+              <div class="description">WeTransfer 风格绿色主题</div>
+            </td>
+            <td class="action">
+              <a href="yes_and_wetransfer_green_ds.html" class="view-btn">查看</a>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="index">09</td>
+            <td>
+              <div class="name">Yellow Green</div>
+              <div class="description">黄绿双色配色方案</div>
+            </td>
+            <td class="action">
+              <a href="yes_and_yellow_green_ds.html" class="view-btn">查看</a>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="index">10</td>
+            <td>
+              <div class="name">Pink Purple Gradient Dark</div>
+              <div class="description">粉紫渐变暗色主题 · 完整 token 集</div>
+            </td>
+            <td class="action">
+              <a href="yes_and_final_tokens.html" class="view-btn">查看</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <footer>
+      <p>Yes & Design Systems Collection · 2026</p>
+    </footer>
+  </div>
+</body>
+</html>

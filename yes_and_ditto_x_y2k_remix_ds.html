@@ -1,0 +1,310 @@
+
+<style>
+  *{box-sizing:border-box;}
+  .sec{margin-bottom:1.8rem;}
+  .st{font-family:monospace;font-size:10px;letter-spacing:.1em;color:#8e989f;text-transform:uppercase;margin:0 0 10px;padding-bottom:7px;border-bottom:.5px solid #163049;}
+  .row{display:flex;align-items:center;gap:12px;padding:7px 0;border-bottom:.5px solid #0f1f2a;}
+  .row:last-child{border-bottom:none;}
+  .dot{width:34px;height:34px;border-radius:9px;flex-shrink:0;}
+  .nm{font-family:monospace;font-size:11px;color:#72828d;width:190px;flex-shrink:0;}
+  .hx{font-family:monospace;font-size:11px;color:#bcc9d3;width:100px;flex-shrink:0;}
+  .ds{font-family:monospace;font-size:10px;color:#163049;}
+  .chip{padding:5px 12px;border-radius:20px;font-size:11px;font-weight:600;border:1px solid;font-family:monospace;}
+  .tint{height:18px;flex:1;border-radius:3px;}
+  .tints{display:flex;gap:3px;margin-top:5px;}
+  .lbl{font-family:monospace;font-size:9px;color:#163049;margin-top:3px;}
+  .iBtn{width:50px;height:50px;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .pd{stroke:rgba(0,0,0,0.32);stroke-width:2.5;stroke-linecap:round;}
+  .pl{stroke:rgba(255,255,255,0.65);stroke-width:2.5;stroke-linecap:round;}
+</style>
+
+<div style="background:#081721;border-radius:16px;padding:20px 24px;">
+
+  <!-- PREVIEW -->
+  <div class="sec">
+    <div class="st">Yes And × Ditto Remix — 完整预览</div>
+    <div style="background:rgba(35,48,57,0.6);border-radius:14px;padding:18px;border:.5px solid rgba(255,255,255,0.1);backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:14px;">
+
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+        <!-- 主CTA：Y2K渐变 -->
+        <button style="padding:13px 28px;border-radius:100px;font-size:14px;font-weight:700;border:none;background:linear-gradient(135deg,#C4AAFF,#FF6FD8);color:#1A0018;font-family:monospace;cursor:pointer;">remix this</button>
+        <!-- 次CTA：Ditto glass -->
+        <button style="padding:12px 20px;border-radius:100px;font-size:14px;font-weight:500;font-family:monospace;background:rgba(255,255,255,0.08);color:#bcc9d3;border:1px solid rgba(255,255,255,0.15);cursor:pointer;">+ add asset</button>
+        <span style="font-family:monospace;font-size:13px;color:#72828d;">9.2k remixed</span>
+      </div>
+
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <span class="chip" style="background:rgba(196,170,255,0.12);border-color:#C4AAFF;color:#C4AAFF;">character</span>
+        <span class="chip" style="background:rgba(255,111,216,0.12);border-color:#FF6FD8;color:#FF6FD8;">outfit</span>
+        <span class="chip" style="background:rgba(255,205,42,0.12);border-color:#FFCD2A;color:#FFCD2A;">prop</span>
+        <span class="chip" style="background:rgba(0,212,255,0.12);border-color:#00D4FF;color:#00D4FF;">scene</span>
+        <span class="chip" style="background:rgba(47,175,81,0.12);border-color:#2FAF51;color:#2FAF51;">style</span>
+        <span class="chip" style="background:rgba(245,167,53,0.12);border-color:#F5A735;color:#F5A735;">lighting</span>
+      </div>
+
+      <div style="display:flex;gap:10px;align-items:center;">
+        <!-- icon btn: Y2K紫→粉 -->
+        <div class="iBtn" style="background:linear-gradient(135deg,#C4AAFF,#FF6FD8);">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4V16M4 10H16" class="pd"/></svg>
+        </div>
+        <!-- icon btn: Y2K黄 -->
+        <div class="iBtn" style="background:linear-gradient(135deg,#FFCD2A,#F5A735);">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4V16M4 10H16" class="pd"/></svg>
+        </div>
+        <!-- icon btn: Ditto glass -->
+        <div class="iBtn" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4V16M4 10H16" stroke="rgba(188,201,211,0.8)" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+        <!-- remix input -->
+        <div style="flex:1;min-width:160px;background:rgba(255,255,255,0.05);border-radius:20px;border:.5px solid rgba(196,170,255,0.3);padding:12px 16px;font-family:monospace;font-size:13px;color:#72828d;">how do you want to remix this?</div>
+      </div>
+
+      <!-- countdown Ditto style -->
+      <div style="font-family:monospace;font-size:36px;color:#C4AAFF;letter-spacing:2px;">06:13:49</div>
+      <div style="font-family:monospace;font-size:12px;color:#72828d;">next remix drop · wed 7pm</div>
+    </div>
+  </div>
+
+  <!-- BG -->
+  <div class="sec">
+    <div class="st">01 · 背景 — Ditto 深海底 × 暖黑混合</div>
+    <div class="row"><div class="dot" style="background:#081721;border:.5px solid #163049;"></div><span class="nm">bg/base</span><span class="hx">#081721</span><span class="ds">Ditto 深海蓝主底</span></div>
+    <div class="row"><div class="dot" style="background:#0D0D1E;"></div><span class="nm">bg/base-warm</span><span class="hx">#0D0D1E</span><span class="ds">偏紫暖底（混合版）</span></div>
+    <div class="row"><div class="dot" style="background:#233039;"></div><span class="nm">bg/surface</span><span class="hx">#233039</span><span class="ds">Ditto card 底</span></div>
+    <div class="row"><div class="dot" style="background:rgba(35,48,57,0.6);border:.5px solid rgba(255,255,255,0.1);"></div><span class="nm">bg/glass</span><span class="hx">rgba(35,48,57,.6)</span><span class="ds">glass card · blur(12px)</span></div>
+    <div class="row"><div class="dot" style="background:#163049;"></div><span class="nm">bg/deep</span><span class="hx">#163049</span><span class="ds">深层 / 分割线底</span></div>
+  </div>
+
+  <!-- ACCENT -->
+  <div class="sec">
+    <div class="st">02 · Accent — Y2K 渐变 × Ditto 色</div>
+    <div class="row">
+      <div class="dot" style="background:linear-gradient(135deg,#C4AAFF,#FF6FD8);"></div>
+      <span class="nm">accent/primary-gradient</span><span class="hx">#C4AAFF→#FF6FD8</span><span class="ds">主 CTA · remix this</span>
+    </div>
+    <div class="row">
+      <div class="dot" style="background:linear-gradient(135deg,#FFCD2A,#F5A735);"></div>
+      <span class="nm">accent/secondary-gradient</span><span class="hx">#FFCD2A→#F5A735</span><span class="ds">次 CTA · Ditto yellow</span>
+    </div>
+    <div class="row"><div class="dot" style="background:#C4AAFF;"></div><span class="nm">accent/purple</span><span class="hx">#C4AAFF</span><span class="ds">渐变起点</span></div>
+    <div class="row"><div class="dot" style="background:#FF6FD8;"></div><span class="nm">accent/pink</span><span class="hx">#FF6FD8</span><span class="ds">渐变终点 · Y2K candy pink</span></div>
+    <div class="row"><div class="dot" style="background:#F748B1;"></div><span class="nm">accent/ditto-pink</span><span class="hx">#F748B1</span><span class="ds">Ditto primary · 纯色备用</span></div>
+    <div class="row"><div class="dot" style="background:#FFCD2A;"></div><span class="nm">accent/yellow</span><span class="hx">#FFCD2A</span><span class="ds">Ditto yellow · 荧光感</span></div>
+    <div class="row"><div class="dot" style="background:#00D4FF;"></div><span class="nm">accent/cyan</span><span class="hx">#00D4FF</span><span class="ds">Ditto lightblue · chip 点缀</span></div>
+    <div class="row"><div class="dot" style="background:#2FAF51;"></div><span class="nm">accent/green</span><span class="hx">#2FAF51</span><span class="ds">Ditto green · success</span></div>
+  </div>
+
+  <!-- NEUTRAL -->
+  <div class="sec">
+    <div class="st">03 · Neutral — Ditto Nu 系统（紫调版）</div>
+    <div class="row"><div class="dot" style="background:#FFFFFF;"></div><span class="nm">neutral/50</span><span class="hx">#FFFFFF</span><span class="ds">Nu-1</span></div>
+    <div class="row"><div class="dot" style="background:#EAE4FF;"></div><span class="nm">neutral/100</span><span class="hx">#EAE4FF</span><span class="ds">紫调极浅 · placeholder</span></div>
+    <div class="row"><div class="dot" style="background:#BCC9D3;"></div><span class="nm">neutral/200</span><span class="hx">#BCC9D3</span><span class="ds">Nu-2 · text-secondary</span></div>
+    <div class="row"><div class="dot" style="background:#8E989F;"></div><span class="nm">neutral/300</span><span class="hx">#8E989F</span><span class="ds">Nu-3 · text-tertiary</span></div>
+    <div class="row"><div class="dot" style="background:#72828D;"></div><span class="nm">neutral/400</span><span class="hx">#72828D</span><span class="ds">Nu-4 · text-disabled</span></div>
+    <div class="row"><div class="dot" style="background:#233039;"></div><span class="nm">neutral/600</span><span class="hx">#233039</span><span class="ds">Nu-6 · bg-surface</span></div>
+    <div class="row"><div class="dot" style="background:#163049;"></div><span class="nm">neutral/700</span><span class="hx">#163049</span><span class="ds">Nu-5 · deep layer</span></div>
+    <div class="row"><div class="dot" style="background:#081721;border:.5px solid #163049;"></div><span class="nm">neutral/900</span><span class="hx">#081721</span><span class="ds">Nu-7 · bg-base</span></div>
+  </div>
+
+  <!-- TEXT -->
+  <div class="sec">
+    <div class="st">04 · 文字色</div>
+    <div class="row"><div class="dot" style="background:#FFFFFF;"></div><span class="nm">text/primary</span><span class="hx">#FFFFFF</span><span class="ds">Nu-1</span></div>
+    <div class="row"><div class="dot" style="background:#BCC9D3;"></div><span class="nm">text/secondary</span><span class="hx">#BCC9D3</span><span class="ds">Nu-2</span></div>
+    <div class="row"><div class="dot" style="background:#8E989F;"></div><span class="nm">text/tertiary</span><span class="hx">#8E989F</span><span class="ds">Nu-3 · meta / caption</span></div>
+    <div class="row"><div class="dot" style="background:#72828D;"></div><span class="nm">text/disabled</span><span class="hx">#72828D</span><span class="ds">Nu-4</span></div>
+    <div class="row"><div class="dot" style="background:#C4AAFF;"></div><span class="nm">text/accent-purple</span><span class="hx">#C4AAFF</span><span class="ds">强调 / countdown</span></div>
+    <div class="row"><div class="dot" style="background:#FF6FD8;"></div><span class="nm">text/accent-pink</span><span class="hx">#FF6FD8</span><span class="ds">热粉强调</span></div>
+    <div class="row"><div class="dot" style="background:#FFCD2A;"></div><span class="nm">text/accent-yellow</span><span class="hx">#FFCD2A</span><span class="ds">黄色强调 / CTA label</span></div>
+  </div>
+
+  <!-- FONT -->
+  <div class="sec">
+    <div class="st">05 · 字体系统 — Ditto × Yes And Remix</div>
+    <div style="display:flex;flex-direction:column;gap:8px;">
+      <div style="background:#233039;border-radius:10px;padding:14px;border:.5px solid rgba(196,170,255,0.2);">
+        <div style="font-family:Georgia,serif;font-size:36px;color:#fff;font-weight:400;line-height:1.1;">Spencer</div>
+        <div style="font-family:monospace;font-size:10px;color:#72828d;margin-top:4px;">display/hero · Spencer 400 · 大标题展示</div>
+        <div style="font-family:Georgia,serif;font-size:22px;color:#EAE4FF;margin-top:6px;font-weight:400;">remix everything</div>
+      </div>
+      <div style="background:#233039;border-radius:10px;padding:14px;border:.5px solid rgba(255,111,216,0.2);">
+        <div style="font-family:monospace;font-size:30px;color:#C4AAFF;font-weight:400;letter-spacing:2px;">Jersey 25</div>
+        <div style="font-family:monospace;font-size:10px;color:#72828d;margin-top:4px;">display/accent · Jersey 25 400 · 数字/强调/倒计时</div>
+        <div style="font-family:monospace;font-size:22px;color:#FF6FD8;margin-top:6px;letter-spacing:1px;">9.2k · 06:13:49</div>
+      </div>
+      <div style="background:#233039;border-radius:10px;padding:14px;">
+        <div style="font-family:sans-serif;font-size:20px;color:#fff;font-weight:400;">Geist / Rubik</div>
+        <div style="font-family:monospace;font-size:10px;color:#72828d;margin-top:4px;">ui/body · weight 400–700 · 正文/按钮/chip</div>
+        <div style="font-family:sans-serif;font-size:14px;color:#BCC9D3;margin-top:6px;line-height:1.5;">used in 2.4k creations · by @yuna · wednesday drop</div>
+      </div>
+      <div style="background:#233039;border-radius:10px;padding:14px;">
+        <div style="font-family:monospace;font-size:18px;color:#8E989F;font-weight:600;">Geist Mono</div>
+        <div style="font-family:monospace;font-size:10px;color:#72828d;margin-top:4px;">mono/chip · Geist Mono 600 · chip label / token</div>
+        <div style="font-family:monospace;font-size:11px;color:#C4AAFF;margin-top:6px;letter-spacing:.05em;">character · outfit · prop · scene</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FONT SCALE -->
+  <div class="sec">
+    <div class="st">06 · 字体梯度</div>
+    <div style="background:#0D0D1E;border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:8px;">
+      <div style="display:flex;align-items:baseline;gap:10px;border-bottom:.5px solid #163049;padding-bottom:7px;">
+        <span style="font-family:Georgia,serif;font-size:48px;color:#fff;font-weight:400;line-height:1;">48</span>
+        <span style="font-family:monospace;font-size:10px;color:#72828d;">Spencer 400 · hero · lh 117%</span>
+      </div>
+      <div style="display:flex;align-items:baseline;gap:10px;border-bottom:.5px solid #163049;padding-bottom:7px;">
+        <span style="font-family:Georgia,serif;font-size:36px;color:#fff;font-weight:400;line-height:1;">36</span>
+        <span style="font-family:monospace;font-size:10px;color:#72828d;">Spencer 400 · xl</span>
+      </div>
+      <div style="display:flex;align-items:baseline;gap:10px;border-bottom:.5px solid #163049;padding-bottom:7px;">
+        <span style="font-family:Georgia,serif;font-size:28px;color:#EAE4FF;font-weight:400;line-height:1;">28</span>
+        <span style="font-family:monospace;font-size:10px;color:#72828d;">Spencer 400 · lg · section title</span>
+      </div>
+      <div style="display:flex;align-items:baseline;gap:10px;border-bottom:.5px solid #163049;padding-bottom:7px;">
+        <span style="font-family:monospace;font-size:48px;color:#C4AAFF;line-height:1;">48</span>
+        <span style="font-family:monospace;font-size:10px;color:#72828d;">Jersey 25 400 · countdown · tabular-nums · letter-spacing 2px</span>
+      </div>
+      <div style="display:flex;align-items:baseline;gap:10px;border-bottom:.5px solid #163049;padding-bottom:7px;">
+        <span style="font-size:18px;color:#fff;font-family:sans-serif;font-weight:700;line-height:1;">18</span>
+        <span style="font-family:monospace;font-size:10px;color:#72828d;">Geist 700 · button label</span>
+      </div>
+      <div style="display:flex;align-items:baseline;gap:10px;border-bottom:.5px solid #163049;padding-bottom:7px;">
+        <span style="font-size:16px;color:#BCC9D3;font-family:sans-serif;font-weight:400;line-height:1.5;">16</span>
+        <span style="font-family:monospace;font-size:10px;color:#72828d;">Geist 400 · body-lg · lh 140%</span>
+      </div>
+      <div style="display:flex;align-items:baseline;gap:10px;border-bottom:.5px solid #163049;padding-bottom:7px;">
+        <span style="font-size:14px;color:#BCC9D3;font-family:sans-serif;font-weight:400;line-height:1.3;">14</span>
+        <span style="font-family:monospace;font-size:10px;color:#72828d;">Geist 400 · body</span>
+      </div>
+      <div style="display:flex;align-items:baseline;gap:10px;border-bottom:.5px solid #163049;padding-bottom:7px;">
+        <span style="font-size:12px;color:#8E989F;font-family:sans-serif;font-weight:600;line-height:1.2;">12</span>
+        <span style="font-family:monospace;font-size:10px;color:#72828d;">Geist 600 · label / meta</span>
+      </div>
+      <div style="display:flex;align-items:baseline;gap:10px;">
+        <span style="font-size:11px;color:#72828D;font-family:monospace;font-weight:600;line-height:1;">11</span>
+        <span style="font-family:monospace;font-size:10px;color:#72828d;">Geist Mono 600 · chip / tag</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- BORDER -->
+  <div class="sec">
+    <div class="st">07 · Border</div>
+    <div class="row"><div class="dot" style="background:linear-gradient(135deg,#C4AAFF,#FF6FD8);border-radius:4px;"></div><span class="nm">border/focus-primary</span><span class="hx">gradient</span><span class="ds">input focus · Y2K</span></div>
+    <div class="row"><div class="dot" style="background:#FFCD2A;border-radius:4px;"></div><span class="nm">border/focus-yellow</span><span class="hx">#FFCD2A</span><span class="ds">alt focus</span></div>
+    <div class="row"><div class="dot" style="background:rgba(255,255,255,0.15);border-radius:4px;border:.5px solid #383838;"></div><span class="nm">border/glass</span><span class="hx">white 15%</span><span class="ds">glass card / btn</span></div>
+    <div class="row"><div class="dot" style="background:rgba(255,255,255,0.08);border-radius:4px;border:.5px solid #383838;"></div><span class="nm">border/subtle</span><span class="hx">white 8%</span><span class="ds">divider</span></div>
+    <div class="row"><div class="dot" style="background:rgba(196,170,255,0.3);border-radius:4px;"></div><span class="nm">border/purple-tint</span><span class="hx">purple 30%</span><span class="ds">chip / input resting</span></div>
+    <div class="row"><div class="dot" style="background:#EF4444;border-radius:4px;"></div><span class="nm">border/error</span><span class="hx">#EF4444</span><span class="ds">error state</span></div>
+  </div>
+
+  <!-- TINT SCALES -->
+  <div class="sec">
+    <div class="st">08 · 叠底色板 bg-purple (#081721 + #C4AAFF)</div>
+    <div class="tints" id="tpu1"></div><div class="tints" id="tpu2"></div>
+    <div class="lbl">1%–20%</div>
+  </div>
+  <div class="sec">
+    <div class="st">09 · 叠底色板 bg-pink (#081721 + #FF6FD8)</div>
+    <div class="tints" id="tpi1"></div><div class="tints" id="tpi2"></div>
+    <div class="lbl">1%–20%</div>
+  </div>
+  <div class="sec">
+    <div class="st">10 · 叠底色板 bg-yellow (#081721 + #FFCD2A)</div>
+    <div class="tints" id="tye1"></div><div class="tints" id="tye2"></div>
+    <div class="lbl">1%–20%</div>
+  </div>
+
+  <!-- SEMANTIC -->
+  <div class="sec">
+    <div class="st">11 · Semantic 状态色</div>
+    <div class="row"><div class="dot" style="background:#10B981;"></div><span class="nm">semantic/success</span><span class="hx">#10B981</span><span class="ds">Ditto V3-Success · &gt;90%</span></div>
+    <div class="row"><div class="dot" style="background:rgba(16,185,129,0.12);"></div><span class="nm">semantic/success-bg</span><span class="hx">rgba 12%</span></div>
+    <div class="row"><div class="dot" style="background:#F5A735;"></div><span class="nm">semantic/warning</span><span class="hx">#F5A735</span><span class="ds">Ditto orange · 60–90%</span></div>
+    <div class="row"><div class="dot" style="background:#EF4444;"></div><span class="nm">semantic/error</span><span class="hx">#EF4444</span><span class="ds">V3-Error</span></div>
+    <div class="row"><div class="dot" style="background:#72828D;"></div><span class="nm">semantic/neutral</span><span class="hx">#72828D</span><span class="ds">&lt;60%</span></div>
+    <div style="display:flex;gap:8px;align-items:center;margin-top:10px;">
+      <div style="width:10px;height:10px;border-radius:50%;background:#10B981;"></div><span style="font-family:monospace;font-size:10px;color:#72828d;">&gt;90%</span>
+      <div style="width:10px;height:10px;border-radius:50%;background:#F5A735;margin-left:8px;"></div><span style="font-family:monospace;font-size:10px;color:#72828d;">60–90%</span>
+      <div style="width:10px;height:10px;border-radius:50%;background:#72828D;margin-left:8px;"></div><span style="font-family:monospace;font-size:10px;color:#72828d;">&lt;60%</span>
+    </div>
+  </div>
+
+  <!-- ELEVATION -->
+  <div class="sec">
+    <div class="st">12 · Elevation — Ditto glass 系统</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+      <div style="background:#233039;border-radius:12px;padding:14px;border:.5px solid #163049;">
+        <div style="font-family:monospace;font-size:10px;color:#8e989f;">0 · flat</div>
+        <div style="font-family:monospace;font-size:9px;color:#72828d;margin-top:4px;">bg #233039</div>
+      </div>
+      <div style="background:rgba(35,48,57,0.8);border-radius:12px;padding:14px;border:.5px solid rgba(255,255,255,0.12);backdrop-filter:blur(10px);">
+        <div style="font-family:monospace;font-size:10px;color:#8e989f;">1 · glass</div>
+        <div style="font-family:monospace;font-size:9px;color:#72828d;margin-top:4px;">blur(10px)</div>
+      </div>
+      <div style="background:rgba(35,48,57,0.4);border-radius:12px;padding:14px;border:.5px solid rgba(196,170,255,0.2);backdrop-filter:blur(24px);">
+        <div style="font-family:monospace;font-size:10px;color:#8e989f;">2 · deep glass</div>
+        <div style="font-family:monospace;font-size:9px;color:#72828d;margin-top:4px;">blur(24px) · purple tint border</div>
+      </div>
+      <div style="background:rgba(8,23,33,0.1);border-radius:12px;padding:14px;border:.5px solid rgba(255,255,255,0.15);backdrop-filter:blur(14px);">
+        <div style="font-family:monospace;font-size:10px;color:#8e989f;">3 · nav</div>
+        <div style="font-family:monospace;font-size:9px;color:#72828d;margin-top:4px;">blur(14px) · sticky header</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OPACITY -->
+  <div class="sec">
+    <div class="st">13 · Opacity</div>
+    <div class="row"><div class="dot" style="background:rgba(255,255,255,0.95);border-radius:5px;"></div><span class="nm">white/95</span><span class="hx">white 95%</span><span class="ds">Ditto primary CTA bg</span></div>
+    <div class="row"><div class="dot" style="background:rgba(255,255,255,0.25);border-radius:5px;"></div><span class="nm">white/25</span><span class="hx">white 25%</span><span class="ds">glass hover</span></div>
+    <div class="row"><div class="dot" style="background:rgba(255,255,255,0.10);border-radius:5px;border:.5px solid #163049;"></div><span class="nm">white/10</span><span class="hx">white 10%</span><span class="ds">glass resting</span></div>
+    <div class="row"><div class="dot" style="background:rgba(255,255,255,0.08);border-radius:5px;border:.5px solid #163049;"></div><span class="nm">white/08</span><span class="hx">white 8%</span><span class="ds">glass btn</span></div>
+    <div class="row"><div class="dot" style="background:rgba(255,255,255,0.60);border-radius:5px;border:.5px solid #163049;"></div><span class="nm">white/60</span><span class="hx">white 60%</span><span class="ds">disabled text</span></div>
+    <div class="row"><div class="dot" style="background:rgba(255,255,255,0.50);border-radius:5px;border:.5px solid #163049;"></div><span class="nm">white/50</span><span class="hx">white 50%</span><span class="ds">legal / micro</span></div>
+    <div class="row"><div class="dot" style="background:rgba(8,23,33,0.95);border-radius:5px;border:.5px solid #163049;"></div><span class="nm">bg/overlay-heavy</span><span class="hx">bg 95%</span><span class="ds">modal backdrop</span></div>
+  </div>
+
+  <!-- Z-INDEX -->
+  <div class="sec" style="margin-bottom:0;">
+    <div class="st">14 · Z-index / Spacing / Radius</div>
+    <div class="row"><span class="nm">z/base · 0</span><span class="ds">普通内容</span></div>
+    <div class="row"><span class="nm">z/content · 2</span><span class="ds">内容层 over sticky bg (Ditto z-[2])</span></div>
+    <div class="row"><span class="nm">z/raised · 10</span><span class="ds">hover card</span></div>
+    <div class="row"><span class="nm">z/nav · 20</span><span class="ds">fixed header (Ditto z-20)</span></div>
+    <div class="row"><span class="nm">z/modal · 60</span><span class="ds">signup modal (Ditto z-[60])</span></div>
+    <div class="row"><span class="nm">z/overlay · 70</span><span class="ds">top overlay</span></div>
+    <div class="row"><span class="nm">z/toast · 1000</span><span class="ds">toast 永远最顶</span></div>
+    <div style="font-family:monospace;font-size:10px;color:#72828d;line-height:2;margin-top:12px;border-top:.5px solid #163049;padding-top:10px;">
+      spacing: 4 / 8 / 12 / 16 / 20 / 24 / 32 / 40 / 48 / 60px<br>
+      radius: 8px input · 12px card · 16px modal · 24px glass-card · full btn<br>
+      border-width: 0.5px hairline · 1px default · 3px featured
+    </div>
+  </div>
+
+</div>
+
+<script>
+function hexToRgb(h){return[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];}
+function blend(b,o,a){return b.map((v,i)=>Math.round(v*(1-a)+o[i]*a));}
+function toHex([r,g,b]){return'#'+[r,g,b].map(v=>v.toString(16).padStart(2,'0')).join('');}
+function makeTints(baseHex,overlayHex,id1,id2){
+  const base=hexToRgb(baseHex),ov=hexToRgb(overlayHex);
+  [[id1,1],[id2,11]].forEach(([id,start])=>{
+    const el=document.getElementById(id);
+    if(!el)return;
+    for(let i=start;i<start+10;i++){
+      const d=document.createElement('div');
+      d.className='tint';
+      d.style.background=toHex(blend(base,ov,i/100));
+      d.title=`${i}%`;
+      el.appendChild(d);
+    }
+  });
+}
+makeTints('#081721','#C4AAFF','tpu1','tpu2');
+makeTints('#081721','#FF6FD8','tpi1','tpi2');
+makeTints('#081721','#FFCD2A','tye1','tye2');
+</script>

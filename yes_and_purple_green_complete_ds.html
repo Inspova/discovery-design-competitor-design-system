@@ -1,0 +1,245 @@
+
+<style>
+  .sec { margin-bottom:2rem; }
+  .sec-title { font-family:monospace; font-size:10px; letter-spacing:0.1em; color:#8A8880; text-transform:uppercase; margin-bottom:10px; padding-bottom:8px; border-bottom:0.5px solid #2A2A28; }
+  .row { display:flex; align-items:center; gap:12px; padding:7px 0; border-bottom:0.5px solid #111110; }
+  .row:last-child { border-bottom:none; }
+  .dot { width:32px; height:32px; border-radius:8px; flex-shrink:0; }
+  .name { font-family:monospace; font-size:11px; color:#8A8880; width:200px; flex-shrink:0; }
+  .hex  { font-family:monospace; font-size:11px; color:#F2F0EB; width:90px; flex-shrink:0; }
+  .desc { font-family:monospace; font-size:10px; color:#3D3D3B; }
+  .chip { padding:5px 12px; border-radius:20px; font-size:11px; font-weight:600; border:1px solid; font-family:monospace; }
+  .btn  { display:inline-block; padding:12px 28px; border-radius:100px; font-size:14px; font-weight:700; border:none; cursor:pointer; }
+  .icon-btn { width:52px; height:52px; border-radius:15px; display:inline-flex; align-items:center; justify-content:center; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+</style>
+
+<div style="background:#0D0D0B; border-radius:16px; padding:20px 24px;">
+
+  <div class="sec">
+    <div class="sec-title">实际效果预览</div>
+    <div style="background:#1A1818; border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:12px;">
+      <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+        <button class="btn" style="background:linear-gradient(135deg,#84EE88,#D1F98E); color:#0A2A0C;">remix this</button>
+        <button class="btn" style="background:linear-gradient(135deg,#C8D1F9,#CBC0EA); color:#1E1840; padding:12px 20px;">+ add asset</button>
+        <span style="font-family:monospace;font-size:13px;color:#5A5856;">9.2k remixed</span>
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <span class="chip" style="background:#0E1A10;border-color:#84EE88;color:#84EE88;">character</span>
+        <span class="chip" style="background:#12101E;border-color:#C8D1F9;color:#C8D1F9;">outfit</span>
+        <span class="chip" style="background:#100E1C;border-color:#CBC0EA;color:#CBC0EA;">prop</span>
+        <span class="chip" style="background:#0C180E;border-color:#D1F98E;color:#D1F98E;">scene</span>
+        <span class="chip" style="background:#111020;border-color:#B8C2F4;color:#B8C2F4;">style</span>
+        <span class="chip" style="background:#0E180E;border-color:#ACF088;color:#ACF088;">lighting</span>
+      </div>
+      <div style="display:flex; gap:10px; align-items:center;">
+        <div class="icon-btn" style="background:linear-gradient(135deg,#C8D1F9,#CBC0EA);">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4V16M4 10H16" stroke="rgba(0,0,0,0.32)" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+        <div class="icon-btn" style="background:linear-gradient(135deg,#84EE88,#D1F98E);">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4V16M4 10H16" stroke="rgba(0,0,0,0.32)" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">01 · 背景 Background</div>
+    <div class="row"><div class="dot" style="background:#0D0D0B;border:0.5px solid #2A2A28;"></div><span class="name">bg/base</span><span class="hex">#0D0D0B</span><span class="desc">主底色</span></div>
+    <div class="row"><div class="dot" style="background:#141210;"></div><span class="name">bg/surface</span><span class="hex">#141210</span><span class="desc">卡片底</span></div>
+    <div class="row"><div class="dot" style="background:#1A1818;"></div><span class="name">bg/card</span><span class="hex">#1A1818</span><span class="desc">悬浮卡片</span></div>
+    <div class="row"><div class="dot" style="background:#222020;"></div><span class="name">bg/elevated</span><span class="hex">#222020</span><span class="desc">分割线 / hover</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">02 · 灰阶 Neutral Scale</div>
+    <div class="row"><div class="dot" style="background:#F2F0EB;"></div><span class="name">neutral/50</span><span class="hex">#F2F0EB</span><span class="desc">text-primary</span></div>
+    <div class="row"><div class="dot" style="background:#C8C6C0;"></div><span class="name">neutral/100</span><span class="hex">#C8C6C0</span><span class="desc">placeholder</span></div>
+    <div class="row"><div class="dot" style="background:#8A8880;"></div><span class="name">neutral/200</span><span class="hex">#8A8880</span><span class="desc">text-secondary</span></div>
+    <div class="row"><div class="dot" style="background:#5A5856;"></div><span class="name">neutral/300</span><span class="hex">#5A5856</span><span class="desc">divider</span></div>
+    <div class="row"><div class="dot" style="background:#3D3D3B;"></div><span class="name">neutral/400</span><span class="hex">#3D3D3B</span><span class="desc">text-disabled / border-subtle</span></div>
+    <div class="row"><div class="dot" style="background:#2A2A28;"></div><span class="name">neutral/500</span><span class="hex">#2A2A28</span><span class="desc">border-default</span></div>
+    <div class="row"><div class="dot" style="background:#222020;"></div><span class="name">neutral/600</span><span class="hex">#222020</span><span class="desc">bg-elevated</span></div>
+    <div class="row"><div class="dot" style="background:#1A1818;"></div><span class="name">neutral/700</span><span class="hex">#1A1818</span><span class="desc">bg-card</span></div>
+    <div class="row"><div class="dot" style="background:#141210;"></div><span class="name">neutral/800</span><span class="hex">#141210</span><span class="desc">bg-surface</span></div>
+    <div class="row"><div class="dot" style="background:#0D0D0B;border:0.5px solid #2A2A28;"></div><span class="name">neutral/900</span><span class="hex">#0D0D0B</span><span class="desc">bg-base</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">03 · 紫色系 Purple Scale</div>
+    <div class="row"><div class="dot" style="background:#F0F2FF;"></div><span class="name">purple/50</span><span class="hex">#F0F2FF</span><span class="desc">最浅 bg tint</span></div>
+    <div class="row"><div class="dot" style="background:#E0E6FF;"></div><span class="name">purple/100</span><span class="hex">#E0E6FF</span><span class="desc">hover bg</span></div>
+    <div class="row"><div class="dot" style="background:#C8D1F9;"></div><span class="name">purple/200 ★</span><span class="hex">#C8D1F9</span><span class="desc">渐变起点 · 蓝紫亮</span></div>
+    <div class="row"><div class="dot" style="background:#B8C2F4;"></div><span class="name">purple/300</span><span class="hex">#B8C2F4</span><span class="desc">border focus · chip border</span></div>
+    <div class="row"><div class="dot" style="background:#CBC0EA;"></div><span class="name">purple/400 ★</span><span class="hex">#CBC0EA</span><span class="desc">渐变终点 · 淡紫灰</span></div>
+    <div class="row"><div class="dot" style="background:#A8A0D8;"></div><span class="name">purple/500</span><span class="hex">#A8A0D8</span><span class="desc">text accent</span></div>
+    <div class="row"><div class="dot" style="background:#8070C0;"></div><span class="name">purple/600</span><span class="hex">#8070C0</span><span class="desc">icon / label</span></div>
+    <div class="row"><div class="dot" style="background:#5A4EA0;"></div><span class="name">purple/700</span><span class="hex">#5A4EA0</span><span class="desc">border default</span></div>
+    <div class="row"><div class="dot" style="background:#3A3070;"></div><span class="name">purple/800</span><span class="hex">#3A3070</span><span class="desc">bg surface</span></div>
+    <div class="row"><div class="dot" style="background:#1E1840;border:0.5px solid #2A2A28;"></div><span class="name">purple/900</span><span class="hex">#1E1840</span><span class="desc">bg base · 近黑紫</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">04 · 绿色系 Green Scale</div>
+    <div class="row"><div class="dot" style="background:#F4FFF0;"></div><span class="name">green/50</span><span class="hex">#F4FFF0</span><span class="desc">最浅 bg tint</span></div>
+    <div class="row"><div class="dot" style="background:#E4FFD8;"></div><span class="name">green/100</span><span class="hex">#E4FFD8</span><span class="desc">hover bg</span></div>
+    <div class="row"><div class="dot" style="background:#D1F98E;"></div><span class="name">green/200 ★</span><span class="hex">#D1F98E</span><span class="desc">渐变终点 · 黄绿亮</span></div>
+    <div class="row"><div class="dot" style="background:#ACF088;"></div><span class="name">green/300</span><span class="hex">#ACF088</span><span class="desc">border focus · chip border</span></div>
+    <div class="row"><div class="dot" style="background:#84EE88;"></div><span class="name">green/400 ★</span><span class="hex">#84EE88</span><span class="desc">渐变起点 · 纯绿亮</span></div>
+    <div class="row"><div class="dot" style="background:#5ACC60;"></div><span class="name">green/500</span><span class="hex">#5ACC60</span><span class="desc">text accent · CTA</span></div>
+    <div class="row"><div class="dot" style="background:#38A840;"></div><span class="name">green/600</span><span class="hex">#38A840</span><span class="desc">icon / label</span></div>
+    <div class="row"><div class="dot" style="background:#207828;"></div><span class="name">green/700</span><span class="hex">#207828</span><span class="desc">border default</span></div>
+    <div class="row"><div class="dot" style="background:#104A18;"></div><span class="name">green/800</span><span class="hex">#104A18</span><span class="desc">bg surface</span></div>
+    <div class="row"><div class="dot" style="background:#082A10;border:0.5px solid #2A2A28;"></div><span class="name">green/900</span><span class="hex">#082A10</span><span class="desc">bg base · 近黑绿</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">05 · Accent 强调色</div>
+    <div class="row">
+      <div class="dot" style="background:linear-gradient(135deg,#84EE88,#D1F98E);"></div>
+      <span class="name">accent/green-gradient</span><span class="hex">#84EE88→#D1F98E</span><span class="desc">主 CTA · remix this</span>
+    </div>
+    <div class="row">
+      <div class="dot" style="background:linear-gradient(135deg,#C8D1F9,#CBC0EA);"></div>
+      <span class="name">accent/purple-gradient</span><span class="hex">#C8D1F9→#CBC0EA</span><span class="desc">次级 CTA · add asset</span>
+    </div>
+    <div class="row"><div class="dot" style="background:#84EE88;"></div><span class="name">accent/green</span><span class="hex">#84EE88</span><span class="desc">绿色单色备用</span></div>
+    <div class="row"><div class="dot" style="background:#CBC0EA;"></div><span class="name">accent/purple</span><span class="hex">#CBC0EA</span><span class="desc">紫色单色备用</span></div>
+    <div class="row"><div class="dot" style="background:#0A2A0C;"></div><span class="name">accent/green-text</span><span class="hex">#0A2A0C</span><span class="desc">绿底文字色</span></div>
+    <div class="row"><div class="dot" style="background:#1E1840;"></div><span class="name">accent/purple-text</span><span class="hex">#1E1840</span><span class="desc">紫底文字色</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">06 · Border 色阶</div>
+    <div class="row"><div class="dot" style="background:#84EE88;border-radius:4px;"></div><span class="name">border/focus-green</span><span class="hex">#84EE88</span><span class="desc">主输入框 focus</span></div>
+    <div class="row"><div class="dot" style="background:#C8D1F9;border-radius:4px;"></div><span class="name">border/focus-purple</span><span class="hex">#C8D1F9</span><span class="desc">次级输入框 focus</span></div>
+    <div class="row"><div class="dot" style="background:#5A5856;border-radius:4px;"></div><span class="name">border/hover</span><span class="hex">#5A5856</span><span class="desc">hovered card</span></div>
+    <div class="row"><div class="dot" style="background:#3D3D3B;border-radius:4px;"></div><span class="name">border/active</span><span class="hex">#3D3D3B</span><span class="desc">active / pressed</span></div>
+    <div class="row"><div class="dot" style="background:#2A2A28;border-radius:4px;"></div><span class="name">border/default</span><span class="hex">#2A2A28</span><span class="desc">resting state</span></div>
+    <div class="row"><div class="dot" style="background:#1A1818;border-radius:4px;"></div><span class="name">border/subtle</span><span class="hex">#1A1818</span><span class="desc">ghost / divider</span></div>
+    <div class="row"><div class="dot" style="background:#D0474A;border-radius:4px;"></div><span class="name">border/error</span><span class="hex">#D0474A</span><span class="desc">error state</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">07 · 文字 Text</div>
+    <div class="row"><div class="dot" style="background:#F2F0EB;"></div><span class="name">text/primary</span><span class="hex">#F2F0EB</span><span class="desc">主文字</span></div>
+    <div class="row"><div class="dot" style="background:#8A8880;"></div><span class="name">text/secondary</span><span class="hex">#8A8880</span><span class="desc">次要信息</span></div>
+    <div class="row"><div class="dot" style="background:#3D3D3B;"></div><span class="name">text/disabled</span><span class="hex">#3D3D3B</span><span class="desc">禁用状态</span></div>
+    <div class="row"><div class="dot" style="background:#C8C6C0;"></div><span class="name">text/placeholder</span><span class="hex">#C8C6C0</span><span class="desc">placeholder</span></div>
+    <div class="row"><div class="dot" style="background:#84EE88;"></div><span class="name">text/accent-green</span><span class="hex">#84EE88</span><span class="desc">绿色强调链接</span></div>
+    <div class="row"><div class="dot" style="background:#C8D1F9;"></div><span class="name">text/accent-purple</span><span class="hex">#C8D1F9</span><span class="desc">紫色强调链接</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">08 · Semantic 状态色</div>
+    <div class="row"><div class="dot" style="background:#84EE88;"></div><span class="name">semantic/success</span><span class="hex">#84EE88</span><span class="desc">= accent green · &gt;90% confidence</span></div>
+    <div class="row"><div class="dot" style="background:#0E1A10;"></div><span class="name">semantic/success-bg</span><span class="hex">#0E1A10</span><span class="desc">success bg</span></div>
+    <div class="row"><div class="dot" style="background:#E8C840;"></div><span class="name">semantic/warning</span><span class="hex">#E8C840</span><span class="desc">60–90% confidence</span></div>
+    <div class="row"><div class="dot" style="background:#2A1F08;"></div><span class="name">semantic/warning-bg</span><span class="hex">#2A1F08</span><span class="desc">warning bg</span></div>
+    <div class="row"><div class="dot" style="background:#D0474A;"></div><span class="name">semantic/error</span><span class="hex">#D0474A</span><span class="desc">failed / blocked</span></div>
+    <div class="row"><div class="dot" style="background:#2A0F10;"></div><span class="name">semantic/error-bg</span><span class="hex">#2A0F10</span><span class="desc">error bg</span></div>
+    <div class="row"><div class="dot" style="background:#5A5856;"></div><span class="name">semantic/neutral</span><span class="hex">#5A5856</span><span class="desc">&lt;60% confidence</span></div>
+    <div class="row"><div class="dot" style="background:#378ADD;"></div><span class="name">semantic/info</span><span class="hex">#378ADD</span><span class="desc">info / tip</span></div>
+    <div style="margin-top:10px; display:flex; gap:8px; align-items:center;">
+      <span style="font-family:monospace;font-size:10px;color:#3D3D3B;">confidence →</span>
+      <div style="width:10px;height:10px;border-radius:50%;background:#84EE88;"></div>
+      <span style="font-family:monospace;font-size:10px;color:#3D3D3B;">&gt;90%</span>
+      <div style="width:10px;height:10px;border-radius:50%;background:#E8C840;margin-left:8px;"></div>
+      <span style="font-family:monospace;font-size:10px;color:#3D3D3B;">60–90%</span>
+      <div style="width:10px;height:10px;border-radius:50%;background:#5A5856;margin-left:8px;"></div>
+      <span style="font-family:monospace;font-size:10px;color:#3D3D3B;">&lt;60%</span>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">09 · Opacity 层级</div>
+    <div class="row"><div class="dot" style="background:rgba(13,13,11,0.95);border:0.5px solid #2A2A28;"></div><span class="name">opacity/overlay-heavy</span><span class="hex">rgba 95%</span><span class="desc">modal backdrop</span></div>
+    <div class="row"><div class="dot" style="background:rgba(13,13,11,0.80);border:0.5px solid #2A2A28;"></div><span class="name">opacity/overlay</span><span class="hex">rgba 80%</span><span class="desc">sheet backdrop</span></div>
+    <div class="row"><div class="dot" style="background:rgba(13,13,11,0.60);border:0.5px solid #2A2A28;"></div><span class="name">opacity/overlay-light</span><span class="hex">rgba 60%</span><span class="desc">tooltip bg</span></div>
+    <div class="row"><div class="dot" style="background:rgba(242,240,235,0.08);border:0.5px solid #2A2A28;"></div><span class="name">opacity/hover</span><span class="hex">white 8%</span><span class="desc">hover on dark</span></div>
+    <div class="row"><div class="dot" style="background:rgba(242,240,235,0.05);border:0.5px solid #2A2A28;"></div><span class="name">opacity/pressed</span><span class="hex">white 5%</span><span class="desc">pressed state</span></div>
+    <div class="row"><div class="dot" style="background:rgba(242,240,235,0.38);border:0.5px solid #2A2A28;"></div><span class="name">opacity/disabled</span><span class="hex">white 38%</span><span class="desc">disabled element</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">10 · Elevation 层级</div>
+    <div class="grid2">
+      <div style="background:#1A1818;border-radius:12px;padding:14px;border:0.5px solid #2A2A28;">
+        <div style="font-family:monospace;font-size:10px;color:#8A8880;">elevation/0 · flat</div>
+        <div style="font-family:monospace;font-size:10px;color:#3D3D3B;margin-top:4px;">border only · bg-card</div>
+      </div>
+      <div style="background:#1A1818;border-radius:12px;padding:14px;border:0.5px solid #3D3D3B;box-shadow:0 2px 8px rgba(0,0,0,0.5);">
+        <div style="font-family:monospace;font-size:10px;color:#8A8880;">elevation/1 · raised</div>
+        <div style="font-family:monospace;font-size:10px;color:#3D3D3B;margin-top:4px;">0 2px 8px · 50%</div>
+      </div>
+      <div style="background:#1A1818;border-radius:12px;padding:14px;border:0.5px solid #3D3D3B;box-shadow:0 4px 16px rgba(0,0,0,0.65);">
+        <div style="font-family:monospace;font-size:10px;color:#8A8880;">elevation/2 · floating</div>
+        <div style="font-family:monospace;font-size:10px;color:#3D3D3B;margin-top:4px;">0 4px 16px · 65%</div>
+      </div>
+      <div style="background:#1A1818;border-radius:12px;padding:14px;border:0.5px solid #3D3D3B;box-shadow:0 8px 32px rgba(0,0,0,0.80);">
+        <div style="font-family:monospace;font-size:10px;color:#8A8880;">elevation/3 · modal</div>
+        <div style="font-family:monospace;font-size:10px;color:#3D3D3B;margin-top:4px;">0 8px 32px · 80%</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">11 · 叠底色板 bg-purple · #0D0D0B + #CBC0EA</div>
+    <div id="ptints1" style="display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin-bottom:6px;"></div>
+    <div id="ptints2" style="display:grid;grid-template-columns:repeat(10,1fr);gap:5px;"></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">12 · 叠底色板 bg-green · #0D0D0B + #84EE88</div>
+    <div id="gtints1" style="display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin-bottom:6px;"></div>
+    <div id="gtints2" style="display:grid;grid-template-columns:repeat(10,1fr);gap:5px;"></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">13 · 图标尺寸 Icon Scale</div>
+    <div style="display:flex;gap:20px;align-items:flex-end;padding:8px 0;">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:6px;"><div style="width:16px;height:16px;background:#3D3D3B;border-radius:3px;"></div><span style="font-family:monospace;font-size:10px;color:#8A8880;">16px</span><span style="font-family:monospace;font-size:9px;color:#3D3D3B;">chip</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:6px;"><div style="width:20px;height:20px;background:#3D3D3B;border-radius:4px;"></div><span style="font-family:monospace;font-size:10px;color:#8A8880;">20px</span><span style="font-family:monospace;font-size:9px;color:#3D3D3B;">button</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:6px;"><div style="width:24px;height:24px;background:#3D3D3B;border-radius:5px;"></div><span style="font-family:monospace;font-size:10px;color:#8A8880;">24px</span><span style="font-family:monospace;font-size:9px;color:#3D3D3B;">nav</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:6px;"><div style="width:32px;height:32px;background:#3D3D3B;border-radius:7px;"></div><span style="font-family:monospace;font-size:10px;color:#8A8880;">32px</span><span style="font-family:monospace;font-size:9px;color:#3D3D3B;">feature</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:6px;"><div style="width:52px;height:52px;background:linear-gradient(135deg,#C8D1F9,#CBC0EA);border-radius:15px;display:flex;align-items:center;justify-content:center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4V16M4 10H16" stroke="rgba(0,0,0,0.32)" stroke-width="2.5" stroke-linecap="round"/></svg></div><span style="font-family:monospace;font-size:10px;color:#8A8880;">52px</span><span style="font-family:monospace;font-size:9px;color:#3D3D3B;">icon-btn</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:6px;"><div style="width:52px;height:52px;background:linear-gradient(135deg,#84EE88,#D1F98E);border-radius:15px;display:flex;align-items:center;justify-content:center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4V16M4 10H16" stroke="rgba(0,0,0,0.32)" stroke-width="2.5" stroke-linecap="round"/></svg></div><span style="font-family:monospace;font-size:10px;color:#8A8880;">52px</span><span style="font-family:monospace;font-size:9px;color:#3D3D3B;">icon-btn</span></div>
+    </div>
+  </div>
+
+  <div class="sec" style="margin-bottom:0;">
+    <div class="sec-title">14 · Z-index 层级</div>
+    <div class="row"><span class="name">z/base · 0</span><span class="desc">普通内容流</span></div>
+    <div class="row"><span class="name">z/raised · 10</span><span class="desc">hover card / floating chip</span></div>
+    <div class="row"><span class="name">z/dropdown · 100</span><span class="desc">@mention 下拉 / asset picker</span></div>
+    <div class="row"><span class="name">z/sticky · 200</span><span class="desc">fixed header / bottom CTA</span></div>
+    <div class="row"><span class="name">z/tooltip · 300</span><span class="desc">tooltip / popover</span></div>
+    <div class="row"><span class="name">z/sheet · 400</span><span class="desc">bottom sheet / action sheet</span></div>
+    <div class="row"><span class="name">z/modal · 500</span><span class="desc">modal dialog</span></div>
+    <div class="row"><span class="name">z/toast · 600</span><span class="desc">toast / snackbar · 永远最顶</span></div>
+  </div>
+
+</div>
+
+<script>
+function hexToRgb(h){return[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];}
+function blend(b,o,a){return b.map((v,i)=>Math.round(v*(1-a)+o[i]*a));}
+function toHex([r,g,b]){return'#'+[r,g,b].map(v=>v.toString(16).padStart(2,'0')).join('');}
+const base=hexToRgb('#0D0D0B');
+function makeTints(color,id1,id2){
+  const ov=hexToRgb(color);
+  [id1,id2].forEach((id,ri)=>{
+    const el=document.getElementById(id);
+    for(let i=1;i<=10;i++){
+      const pct=ri*10+i;
+      const hex=toHex(blend(base,ov,pct/100));
+      const d=document.createElement('div');
+      d.style.cssText='display:flex;flex-direction:column;align-items:center;gap:3px;';
+      d.innerHTML=`<div style="width:100%;height:38px;background:${hex};border-radius:5px;border:0.5px solid rgba(255,255,255,0.04);"></div><span style="font-family:monospace;font-size:9px;color:#3D3D3B;">${hex}</span><span style="font-family:monospace;font-size:9px;color:#2A2A28;">${pct}%</span>`;
+      el.appendChild(d);
+    }
+  });
+}
+makeTints('#CBC0EA','ptints1','ptints2');
+makeTints('#84EE88','gtints1','gtints2');
+</script>

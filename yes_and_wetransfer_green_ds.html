@@ -1,0 +1,169 @@
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  .sec { margin-bottom:2rem; }
+  .sec-title { font-family:monospace; font-size:10px; letter-spacing:0.1em; color:#6B8F6B; text-transform:uppercase; margin-bottom:10px; padding-bottom:8px; border-bottom:0.5px solid #1E2E1E; }
+  .row { display:flex; align-items:center; gap:12px; padding:7px 0; border-bottom:0.5px solid #141E14; }
+  .row:last-child { border-bottom:none; }
+  .dot { width:32px; height:32px; border-radius:8px; flex-shrink:0; }
+  .name { font-family:monospace; font-size:11px; color:#6B8F6B; width:210px; flex-shrink:0; }
+  .hex  { font-family:monospace; font-size:11px; color:#E8F5E8; width:90px; flex-shrink:0; }
+  .desc { font-family:monospace; font-size:10px; color:#2E4A2E; }
+  .btn  { display:inline-block; padding:13px 28px; border-radius:100px; font-size:14px; font-weight:700; border:none; cursor:pointer; }
+  .chip { padding:5px 12px; border-radius:20px; font-size:11px; font-weight:600; border:1px solid; font-family:monospace; }
+</style>
+
+<div style="background:#0A1A0A; border-radius:16px; padding:20px 24px;">
+
+  <div class="sec">
+    <div class="sec-title">实际效果预览</div>
+    <div style="background:#141E14; border-radius:12px; padding:16px; display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+      <button class="btn" style="background:#7AE87A; color:#0A1A0A; font-family:'Geist',sans-serif;">Send</button>
+      <button class="btn" style="background:transparent; border:1px solid #2E4A2E; color:#E8F5E8; font-family:'Geist',sans-serif;">+ Add files</button>
+      <span style="font-size:13px; color:#4A6B4A; font-family:'Geist',sans-serif;">155.5 GB available</span>
+    </div>
+    <div style="margin-top:10px; background:#141E14; border-radius:12px; padding:14px 16px;">
+      <div style="display:flex; align-items:center; gap:12px; padding:10px 0; border-bottom:0.5px solid #1E2E1E;">
+        <div style="width:36px;height:36px;border-radius:50%;background:#2E4A2E;display:flex;align-items:center;justify-content:center;font-size:14px;color:#7AE87A;font-family:monospace;font-weight:600;">TP</div>
+        <div>
+          <div style="font-family:'Geist',sans-serif;font-size:14px;font-weight:600;color:#E8F5E8;">Team Picasso</div>
+          <div style="font-family:monospace;font-size:11px;color:#4A6B4A;">Promo assets, +1</div>
+        </div>
+        <div style="margin-left:auto;color:#4A6B4A;font-size:16px;">✓✓</div>
+      </div>
+      <div style="display:flex; align-items:center; gap:12px; padding:10px 0;">
+        <div style="width:36px;height:36px;border-radius:50%;background:#1E3A1E;display:flex;align-items:center;justify-content:center;font-size:14px;color:#7AE87A;font-family:monospace;font-weight:600;">JJ</div>
+        <div>
+          <div style="font-family:'Geist',sans-serif;font-size:14px;font-weight:600;color:#E8F5E8;">John Johnson</div>
+          <div style="font-family:monospace;font-size:11px;color:#4A6B4A;">Demo_final.mov</div>
+        </div>
+        <div style="margin-left:auto;color:#4A6B4A;font-size:16px;">✓✓</div>
+      </div>
+    </div>
+    <div style="margin-top:10px; display:inline-block; background:#7AE87A; color:#0A1A0A; font-family:monospace; font-size:11px; font-weight:700; padding:4px 12px; border-radius:20px;">Video assets.zip</div>
+    <span style="font-family:monospace;font-size:11px;color:#4A6B4A;margin-left:8px;">Cover_bg.png</span>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">01 · 背景 Background</div>
+    <div class="row"><div class="dot" style="background:#060E06; border:0.5px solid #1E2E1E;"></div><span class="name">bg/deep</span><span class="hex">#060E06</span><span class="desc">最深底色 · 星空背景</span></div>
+    <div class="row"><div class="dot" style="background:#0A1A0A;"></div><span class="name">bg/base</span><span class="hex">#0A1A0A</span><span class="desc">主底色 · page background</span></div>
+    <div class="row"><div class="dot" style="background:#0F220F;"></div><span class="name">bg/surface</span><span class="hex">#0F220F</span><span class="desc">卡片底</span></div>
+    <div class="row"><div class="dot" style="background:#141E14;"></div><span class="name">bg/card</span><span class="hex">#141E14</span><span class="desc">悬浮卡片</span></div>
+    <div class="row"><div class="dot" style="background:#1E2E1E;"></div><span class="name">bg/elevated</span><span class="hex">#1E2E1E</span><span class="desc">分割线 / hover 状态</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">02 · Accent 强调色</div>
+    <div class="row"><div class="dot" style="background:#7AE87A;"></div><span class="name">accent/primary</span><span class="hex">#7AE87A</span><span class="desc">主 CTA · Send · 荧光绿</span></div>
+    <div class="row"><div class="dot" style="background:#9EF09E;"></div><span class="name">accent/primary-hover</span><span class="hex">#9EF09E</span><span class="desc">hover 态（亮一档）</span></div>
+    <div class="row"><div class="dot" style="background:#5AC05A;"></div><span class="name">accent/primary-pressed</span><span class="hex">#5AC05A</span><span class="desc">pressed 态（深一档）</span></div>
+    <div class="row"><div class="dot" style="background:#0A1A0A;"></div><span class="name">accent/primary-text</span><span class="hex">#0A1A0A</span><span class="desc">绿底上的文字色</span></div>
+    <div class="row"><div class="dot" style="background:#2A5C2A;"></div><span class="name">accent/glow</span><span class="hex">#2A5C2A</span><span class="desc">绿色光晕背景 · 星光效果</span></div>
+    <div class="row">
+      <div class="dot" style="background:linear-gradient(135deg, #0A3A0A 0%, #0A1A0A 60%); border-radius:8px;"></div>
+      <span class="name">accent/ambient</span>
+      <span class="hex">gradient</span>
+      <span class="desc">右上角绿色光晕背景渐变</span>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">03 · 文字 Text</div>
+    <div class="row"><div class="dot" style="background:#E8F5E8;"></div><span class="name">text/primary</span><span class="hex">#E8F5E8</span><span class="desc">主文字（暖白偏绿）</span></div>
+    <div class="row"><div class="dot" style="background:#8AB88A;"></div><span class="name">text/secondary</span><span class="hex">#8AB88A</span><span class="desc">次要信息</span></div>
+    <div class="row"><div class="dot" style="background:#4A6B4A;"></div><span class="name">text/tertiary</span><span class="hex">#4A6B4A</span><span class="desc">monospace 标签 / 时间戳</span></div>
+    <div class="row"><div class="dot" style="background:#2E4A2E;"></div><span class="name">text/disabled</span><span class="hex">#2E4A2E</span><span class="desc">禁用状态</span></div>
+    <div class="row"><div class="dot" style="background:#7AE87A;"></div><span class="name">text/accent</span><span class="hex">#7AE87A</span><span class="desc">链接 / 强调文字</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">04 · Border 色阶</div>
+    <div class="row"><div class="dot" style="background:#7AE87A; border-radius:4px;"></div><span class="name">border/focus</span><span class="hex">#7AE87A</span><span class="desc">focused input</span></div>
+    <div class="row"><div class="dot" style="background:#3A5A3A; border-radius:4px;"></div><span class="name">border/hover</span><span class="hex">#3A5A3A</span><span class="desc">hovered card</span></div>
+    <div class="row"><div class="dot" style="background:#2E4A2E; border-radius:4px;"></div><span class="name">border/default</span><span class="hex">#2E4A2E</span><span class="desc">resting state</span></div>
+    <div class="row"><div class="dot" style="background:#1E2E1E; border-radius:4px;"></div><span class="name">border/subtle</span><span class="hex">#1E2E1E</span><span class="desc">divider / ghost</span></div>
+    <div class="row"><div class="dot" style="background:#C84A4A; border-radius:4px;"></div><span class="name">border/error</span><span class="hex">#C84A4A</span><span class="desc">error state</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">05 · 叠底色板 bg-green (#0A1A0A + #7AE87A 1%–20%)</div>
+    <div style="display:grid; grid-template-columns:repeat(10,1fr); gap:6px; margin-bottom:6px;">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#0B1B0B;border-radius:5px;border:0.5px solid rgba(122,232,122,0.08);"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">1%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#0C1C0C;border-radius:5px;border:0.5px solid rgba(122,232,122,0.08);"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">2%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#0D1D0D;border-radius:5px;border:0.5px solid rgba(122,232,122,0.08);"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">3%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#0E1E0E;border-radius:5px;border:0.5px solid rgba(122,232,122,0.08);"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">4%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#0F1F0F;border-radius:5px;border:0.5px solid rgba(122,232,122,0.08);"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">5%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#102010;border-radius:5px;border:0.5px solid rgba(122,232,122,0.08);"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">6%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#112111;border-radius:5px;border:0.5px solid rgba(122,232,122,0.08);"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">7%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#122212;border-radius:5px;border:0.5px solid rgba(122,232,122,0.08);"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">8%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#132313;border-radius:5px;border:0.5px solid rgba(122,232,122,0.08);"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">9%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#142414;border-radius:5px;border:0.5px solid rgba(122,232,122,0.08);"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">10%</span></div>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(10,1fr); gap:6px;">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#152515;border-radius:5px;"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">11%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#162616;border-radius:5px;"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">12%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#172717;border-radius:5px;"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">13%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#182818;border-radius:5px;"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">14%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#192919;border-radius:5px;"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">15%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#1A2A1A;border-radius:5px;"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">16%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#1B2B1B;border-radius:5px;"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">17%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#1C2C1C;border-radius:5px;"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">18%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#1D2D1D;border-radius:5px;"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">19%</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:3px;"><div style="width:100%;height:36px;background:#1E2E1E;border-radius:5px;"></div><span style="font-family:monospace;font-size:9px;color:#2E4A2E;">20%</span></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">06 · 灰阶 Neutral Scale（绿调版）</div>
+    <div class="row"><div class="dot" style="background:#E8F5E8;"></div><span class="name">neutral/50</span><span class="hex">#E8F5E8</span><span class="desc">= text-primary</span></div>
+    <div class="row"><div class="dot" style="background:#B8D8B8;"></div><span class="name">neutral/100</span><span class="hex">#B8D8B8</span><span class="desc">placeholder</span></div>
+    <div class="row"><div class="dot" style="background:#8AB88A;"></div><span class="name">neutral/200</span><span class="hex">#8AB88A</span><span class="desc">= text-secondary</span></div>
+    <div class="row"><div class="dot" style="background:#5A8A5A;"></div><span class="name">neutral/300</span><span class="hex">#5A8A5A</span><span class="desc">divider</span></div>
+    <div class="row"><div class="dot" style="background:#3A5A3A;"></div><span class="name">neutral/400</span><span class="hex">#3A5A3A</span><span class="desc">= text-disabled</span></div>
+    <div class="row"><div class="dot" style="background:#2E4A2E;"></div><span class="name">neutral/500</span><span class="hex">#2E4A2E</span><span class="desc">= border-default</span></div>
+    <div class="row"><div class="dot" style="background:#1E2E1E;"></div><span class="name">neutral/600</span><span class="hex">#1E2E1E</span><span class="desc">= bg-elevated</span></div>
+    <div class="row"><div class="dot" style="background:#141E14;"></div><span class="name">neutral/700</span><span class="hex">#141E14</span><span class="desc">= bg-card</span></div>
+    <div class="row"><div class="dot" style="background:#0F220F;"></div><span class="name">neutral/800</span><span class="hex">#0F220F</span><span class="desc">= bg-surface</span></div>
+    <div class="row"><div class="dot" style="background:#0A1A0A; border:0.5px solid #1E2E1E;"></div><span class="name">neutral/900</span><span class="hex">#0A1A0A</span><span class="desc">= bg-base</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">07 · Semantic 状态色（绿调版）</div>
+    <div class="row"><div class="dot" style="background:#7AE87A;"></div><span class="name">semantic/success</span><span class="hex">#7AE87A</span><span class="desc">= accent · high confidence</span></div>
+    <div class="row"><div class="dot" style="background:#E8C840;"></div><span class="name">semantic/warning</span><span class="hex">#E8C840</span><span class="desc">medium confidence 60–90%</span></div>
+    <div class="row"><div class="dot" style="background:#C84A4A;"></div><span class="name">semantic/error</span><span class="hex">#C84A4A</span><span class="desc">failed / blocked</span></div>
+    <div class="row"><div class="dot" style="background:#4A8AC8;"></div><span class="name">semantic/info</span><span class="hex">#4A8AC8</span><span class="desc">info / tip</span></div>
+    <div style="margin-top:10px; display:flex; gap:8px; align-items:center;">
+      <span style="font-family:monospace; font-size:10px; color:#2E4A2E;">confidence dots →</span>
+      <div style="width:10px;height:10px;border-radius:50%;background:#7AE87A;"></div>
+      <span style="font-family:monospace; font-size:10px; color:#2E4A2E;">&gt;90%</span>
+      <div style="width:10px;height:10px;border-radius:50%;background:#E8C840;margin-left:8px;"></div>
+      <span style="font-family:monospace; font-size:10px; color:#2E4A2E;">60–90%</span>
+      <div style="width:10px;height:10px;border-radius:50%;background:#3A5A3A;margin-left:8px;"></div>
+      <span style="font-family:monospace; font-size:10px; color:#2E4A2E;">&lt;60%</span>
+    </div>
+  </div>
+
+  <div class="sec" style="margin-bottom:0;">
+    <div class="sec-title">08 · 三套主题对照</div>
+    <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px;">
+      <div style="background:#141E14; border-radius:10px; padding:12px; border:0.5px solid #2E4A2E;">
+        <div style="font-family:monospace; font-size:10px; color:#7AE87A; margin-bottom:8px;">★ 深绿版 Forest</div>
+        <button style="width:100%; padding:8px; border-radius:20px; background:#7AE87A; color:#0A1A0A; font-size:12px; font-weight:700; border:none; font-family:monospace;">remix this</button>
+        <div style="font-family:monospace; font-size:9px; color:#2E4A2E; margin-top:8px; line-height:1.8;">bg #0A1A0A<br>accent #7AE87A<br>text #E8F5E8</div>
+      </div>
+      <div style="background:#1A1A17; border-radius:10px; padding:12px; border:0.5px solid #2A2A28;">
+        <div style="font-family:monospace; font-size:10px; color:#FF5FA0; margin-bottom:8px;">粉紫版 Y2K</div>
+        <button style="width:100%; padding:8px; border-radius:20px; background:linear-gradient(90deg,#FF5FA0,#D4CCFF); color:#1A1040; font-size:12px; font-weight:700; border:none; font-family:monospace;">remix this</button>
+        <div style="font-family:monospace; font-size:9px; color:#3D3D3B; margin-top:8px; line-height:1.8;">bg #0D0D0B<br>accent gradient<br>text #F2F0EB</div>
+      </div>
+      <div style="background:#1A1A17; border-radius:10px; padding:12px; border:0.5px solid #2A2A28;">
+        <div style="font-family:monospace; font-size:10px; color:#FFE135; margin-bottom:8px;">黄绿版 Hype</div>
+        <button style="width:100%; padding:8px; border-radius:20px; background:#FFE135; color:#1A1200; font-size:12px; font-weight:700; border:none; font-family:monospace;">remix this</button>
+        <div style="font-family:monospace; font-size:9px; color:#3D3D3B; margin-top:8px; line-height:1.8;">bg #0D0D0B<br>accent #FFE135<br>text #F2F0EB</div>
+      </div>
+    </div>
+  </div>
+
+</div>
